@@ -26,77 +26,45 @@ variables:
         06s: SPRINT
         07wu: WUP
         08r: RACE
+  mwr_session:
+    type: select
+    select:
+      field: event.code
+      values:
+        01fp1: FP1
+        02p: Practice
+        03fp2: FP2
+        06s: Sprint
+        07wu: Warm Up
+        08r: Race
 schedule:
   schedule_url: https://raw.githubusercontent.com/dspagnol/motorr-schedule-test1/main/motogp
 torrent_acquisition:
+  # MWR single-session releases (Uindex, LimeTorrents, The Pirate Bay), e.g.
+  # "MotoGP 2026 Round21 Portugal FP2 WEB-DL 1080p H264 English-MWR".
   - id: public_sports
     applies_to:
       event_codes:
         - 01fp1
         - 02p
         - 03fp2
-        - 04q1
-        - 05q2
         - 06s
         - 07wu
         - 08r
-    indexer_capabilities:
-      - public-sports
+    priority: 45
     query_template: motogp ${season.code} round${round.code}
-file_matchers:
-  - id: motomundo-watch
-    applies_to:
-      event_codes:
-        - 01fp1
-        - 02p
-        - 03fp2
-        - 04q1
-        - 05q2
-      source_kinds:
-        - watch_directory
-    priority: 10
-    relative_path_regex: '[0-9]+\.MotoMundo\.net\.${season.code}\.R${round.code}\.MGP\.[^\.]+\.${var.watch_token}\.(?:mp4|mkv)$'
-  - id: motomundo-watch-q-broadcast
-    applies_to:
-      event_codes:
-        - 04q1
-        - 05q2
-      source_kinds:
-        - watch_directory
-    priority: 11
-    relative_path_regex: '[0-9]+\.MotoMundo\.net\.${season.code}\.R${round.code}\.MGP\.[^\.]+\.QUALY(?:-(?:TNT|DAZN|VDPass))?\.(?:mp4|mkv)$'
-  - id: motomundo-watch-06s
-    applies_to:
-      event_codes:
-        - 06s
-      source_kinds:
-        - watch_directory
-    priority: 10
-    relative_path_regex: '[0-9]+\.MotoMundo\.net\.${season.code}\.R${round.code}\.MGP\.[^\.]+\.SPRINT(?:-(?:Dorna|VDPass|TNT|DAZN))?\.(?:mp4|mkv)$'
-  - id: motomundo-watch-07wu
-    applies_to:
-      event_codes:
-        - 07wu
-      source_kinds:
-        - watch_directory
-    priority: 10
-    relative_path_regex: '[0-9]+\.MotoMundo\.net\.${season.code}\.R${round.code}\.MGP\.[^\.]+\.(?:WARMUP|WUP)(?:-(?:Dorna|VDPass))?\.(?:mp4|mkv)$'
-  - id: motomundo-watch-08r
+    listing_title_regex: 'MotoGP ${season.code} Round${round.code} (?:[^/\s]+ )+?${var.mwr_session} (?:[^/\s]+ )*?WEB[- .]DL '
+    file_regex: 'MotoGP ${season.code} Round${round.code} (?:[^/\s]+ )+?${var.mwr_session} (?:[^/\s]+ )*?WEB[- .]DL [^/]*\.(?:mkv|mp4)$'
+  # RuTracker weekend bundle with Polsat race files, e.g. "Moto Grand Prix
+  # (MotoGP, Moto2, Moto3) 2026 Этап 20 Qatar (Lusail) Спринт, гонки [..., Polsat, ENG/...]".
+  - id: rutracker_polsat
     applies_to:
       event_codes:
         - 08r
-      source_kinds:
-        - watch_directory
-    priority: 10
-    relative_path_regex: '[0-9]+\.MotoMundo\.net\.${season.code}\.R${round.code}\.MGP\.[^\.]+\.RACE(?:-(?:Dorna|VDPass|TNT|DAZN))?\.(?:mp4|mkv)$'
-  - id: polsat-torrent-08r
-    applies_to:
-      event_codes:
-        - 08r
-      source_kinds:
-        - torrent
-    priority: 50
-    relative_path_regex: MotoGP\.${season.code}\.Round${round.code}\..+\.Race\.Polsat\..+\.(?:mkv|mp4)$
+    priority: 40
+    query_template: motogp ${season.code} ${round.code} eng
+    listing_title_regex: 'Moto Grand Prix \(MotoGP, Moto2, Moto3(?:, MotoE)?\) ${season.code} Этап ${round.code} .*гонки.*Polsat.*ENG'
+    file_regex: MotoGP\.${season.code}\.Round${round.code}\..+\.Race\.Polsat\..+\.(?:mkv|mp4)$
 watch_directory_acquisition:
   - id: motomundo-watch
     applies_to:

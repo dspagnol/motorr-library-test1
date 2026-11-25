@@ -7,7 +7,7 @@ topics:
   package:
     version: 0.1.0
     url: https://raw.githubusercontent.com/dspagnol/motorr-library-test1/main/packages/bmc/v1/topic.v1.yaml
-    topic_sha256: b13c033da5f661f21ff38583d5abc09e35b9bc367b9524e43c349981240191f0
+    topic_sha256: 3aa7e51e2d9fa11c944651e640984e39a87c0e79c54b53b9e9279957bc56189c
   core_compatibility:
     min: 0.0.1
 - code: f1
@@ -21,7 +21,7 @@ topics:
   package:
     version: 0.1.0
     url: https://raw.githubusercontent.com/dspagnol/motorr-library-test1/main/packages/f1/v1/topic.v1.yaml
-    topic_sha256: 0973378da0cd5e52261c10472e47411a543007b20edcc136d8e14f4e9289fdad
+    topic_sha256: ff1b4e88d539f096ab029b7c509028d242f44cea641475009105f02d9f4ddbc6
   core_compatibility:
     min: 0.0.1
 - code: invictafc
@@ -38,7 +38,7 @@ topics:
   package:
     version: 0.1.0
     url: https://raw.githubusercontent.com/dspagnol/motorr-library-test1/main/packages/invictafc/v1/topic.v1.yaml
-    topic_sha256: bc91890966eb4af349a6d7a97d368f86c49666c1f35e9fb4a9086d1ba178b5c1
+    topic_sha256: 83b6a2aa1f422509e29a856fe2e1ce9a1f1129aea5e588c1745058f6c8d5e681
   core_compatibility:
     min: 0.0.1
 - code: moto2
@@ -48,7 +48,7 @@ topics:
   package:
     version: 0.1.0
     url: https://raw.githubusercontent.com/dspagnol/motorr-library-test1/main/packages/moto2/v1/topic.v1.yaml
-    topic_sha256: a6f023c87ee1dcb08306c04a2c04d714c5d8ca9a23655c4ae4b0b940ee1c8f51
+    topic_sha256: 0f1cdbde2e6806e827e1e977f0fa994d595a3c429da615a611189e273f4812b6
   core_compatibility:
     min: 0.0.1
 - code: moto3
@@ -58,19 +58,7 @@ topics:
   package:
     version: 0.1.0
     url: https://raw.githubusercontent.com/dspagnol/motorr-library-test1/main/packages/moto3/v1/topic.v1.yaml
-    topic_sha256: d053e3936131efd3a2a88fccf9c393811fa4eba9f4a51123e2751b9e2da15281
-  core_compatibility:
-    min: 0.0.1
-- code: motoe
-  name: MotoE
-  description: The FIM Enel MotoE World Championship (formerly known as the MotoE
-    World Cup) is a class of motorcycle racing that uses only electric motorcycles.
-    The series is sanctioned by the FIM and the inaugural season in 2019 was due to
-    support MotoGP at five of the European circuits.
-  package:
-    version: 0.1.0
-    url: https://raw.githubusercontent.com/dspagnol/motorr-library-test1/main/packages/motoe/v1/topic.v1.yaml
-    topic_sha256: 9fd51d8352d727e23f077839c2c03e830963f326cffd3b20e7dba7225b095c15
+    topic_sha256: 6e9d88bb939e94268507317a5830484379ce7a3d5e8bf5595d03423058fdd6ea
   core_compatibility:
     min: 0.0.1
 - code: motogp
@@ -82,7 +70,7 @@ topics:
   package:
     version: 0.1.0
     url: https://raw.githubusercontent.com/dspagnol/motorr-library-test1/main/packages/motogp/v1/topic.v1.yaml
-    topic_sha256: 61f13dfd28e0dfc55a7f51f5705f64cf144d8f2d33a8083b15b61d6d6246dcad
+    topic_sha256: 772d58d1575fcc2e44826817fdc44f9e0f7cd75dbf15b7f996d4cb35bc4f5142
   core_compatibility:
     min: 0.0.1
 - code: ufc
@@ -92,70 +80,6 @@ topics:
   package:
     version: 0.1.0
     url: https://raw.githubusercontent.com/dspagnol/motorr-library-test1/main/packages/ufc/v1/topic.v1.yaml
-    topic_sha256: a607e722aeeb9551247f6339d20000c4b70d232960bda27cbd739113bc7245ba
-  core_compatibility:
-    min: 0.0.1
-- code: wsbk
-  name: WorldSBK
-  description: 'Superbike World Championship (also known as WorldSBK, SBK, World Superbike,
-    WSB, or WSBK) is a
-
-    silhouette road racing series based on heavily modified production sports motorcycles.'
-  package:
-    version: 0.1.0
-    url: https://raw.githubusercontent.com/dspagnol/motorr-library-test1/main/packages/wsbk/v1/topic.v1.yaml
-    topic_sha256: a735c4cecd63b7547f0735998bc591366e119f67219ca5d32806b5afa57e8365
-  core_compatibility:
-    min: 0.0.1
-- code: wspb
-  name: WorldSPB
-  description: The Sportbike World Championship (or short abbreviated as WorldSPB)
-    is a motorcycle racing competition on paved surfaces, for production-based motorcycles.
-    The class replaced the Supersport 300 World Championship which ran for nine seasons
-    as the support class for the Superbike World Championship from 2017 up to 2025.
-  package:
-    version: 0.1.0
-    url: https://raw.githubusercontent.com/dspagnol/motorr-library-test1/main/packages/wspb/v1/topic.v1.yaml
-    topic_sha256: 7d1963c1c7fcd27e888c652e41de222aa713a8d2fc935283b43890adbb6a89ff
-  core_compatibility:
-    min: 0.0.1
-- code: wssp
-  name: WorldSSP
-  description: 'The Supersport World Championship, abbreviated to WorldSSP, is a motorcycle
-    racing competition on hard-surfaced circuits, based on mid-sized sports motorcycles.
-
-    Competition machines were originally based on production-based motorcycles with
-    600 cc to 955 cc engines, depending on the number of cylinders.
-
-    After trials in UK national series British Supersport, from 2022 the regulations
-    have changed to allow eligibility of larger-displacement engines, to reflect the
-    engine sizes being produced and encourage different manufacturers.'
-  package:
-    version: 0.1.0
-    url: https://raw.githubusercontent.com/dspagnol/motorr-library-test1/main/packages/wssp/v1/topic.v1.yaml
-    topic_sha256: 1c43bbfaae298cf09338402347260050e2c8a322fc0519a4609fac5ef6b6e567
-  core_compatibility:
-    min: 0.0.1
-- code: wssp300
-  name: WorldSSP300
-  description: 'The Supersport 300 World Championship (or short abbreviated as WorldSSP300)
-    is a motorcycle racing competition on paved surfaces, for production-based motorcycles.
-
-    Created in 2017, the championship runs as a support class to the Superbike World
-    Championship.'
-  package:
-    version: 0.1.0
-    url: https://raw.githubusercontent.com/dspagnol/motorr-library-test1/main/packages/wssp300/v1/topic.v1.yaml
-    topic_sha256: b73fcfa9489159f8343f2982d26212ea3d882a71d45e3f168978129f342958bf
-  core_compatibility:
-    min: 0.0.1
-- code: wwcr
-  name: WorldWCR
-  description: The FIM Women's Circuit Racing World Championship (WorldWCR) is the
-    premier female only circuit racing series.
-  package:
-    version: 0.1.0
-    url: https://raw.githubusercontent.com/dspagnol/motorr-library-test1/main/packages/wwcr/v1/topic.v1.yaml
-    topic_sha256: 76ae886d846ad7edda03efb268f5d7d7713863cf8ace8926bbc5e10c7b149410
+    topic_sha256: b2564d5d1746a7c521a924b3124e3379f4fb5bbf2adfa1b8899b1937675f5626
   core_compatibility:
     min: 0.0.1
