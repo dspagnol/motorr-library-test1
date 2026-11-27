@@ -7,7 +7,7 @@ topics:
   package:
     version: 0.1.0
     url: https://raw.githubusercontent.com/dspagnol/motorr-library-test1/main/packages/bmc/v1/topic.v1.yaml
-    topic_sha256: 3aa7e51e2d9fa11c944651e640984e39a87c0e79c54b53b9e9279957bc56189c
+    topic_sha256: 92e7eae002a229c1ec71449830296a7c13a2d746bc9a754af1e54b2a9fa94a8f
   core_compatibility:
     min: 0.0.1
 - code: f1
@@ -21,24 +21,19 @@ topics:
   package:
     version: 0.1.0
     url: https://raw.githubusercontent.com/dspagnol/motorr-library-test1/main/packages/f1/v1/topic.v1.yaml
-    topic_sha256: ff1b4e88d539f096ab029b7c509028d242f44cea641475009105f02d9f4ddbc6
+    topic_sha256: 0dd373fb868b82355e4ff98d1b30ad68a13827f38bc433b649bb705882cfe90a
   core_compatibility:
     min: 0.0.1
 - code: invictafc
   name: Invicta FC
-  description: 'Invicta Fighting Championships, also known as Invicta FC, is an American
-
-    professional mixed martial arts (MMA) promotion dedicated to women''s mixed
-
-    martial arts that was founded in 2012 by Janet Martin and Shannon Knapp.
-
-    The promotion is currently owned by the Canadian-based Anthem Sports &
-
-    Entertainment.'
+  description: Invicta Fighting Championships, also known as Invicta FC, is an American
+    professional mixed martial arts (MMA) promotion dedicated to women's mixed martial
+    arts that was founded in 2012 by Janet Martin and Shannon Knapp. The promotion
+    is currently owned by the Canadian-based Anthem Sports & Entertainment.
   package:
     version: 0.1.0
     url: https://raw.githubusercontent.com/dspagnol/motorr-library-test1/main/packages/invictafc/v1/topic.v1.yaml
-    topic_sha256: 83b6a2aa1f422509e29a856fe2e1ce9a1f1129aea5e588c1745058f6c8d5e681
+    topic_sha256: 6527af397cdb292595cb6e420a62a11848549b6e1f7e49cde57d2d74eb2666b0
   core_compatibility:
     min: 0.0.1
 - code: moto2
@@ -48,7 +43,7 @@ topics:
   package:
     version: 0.1.0
     url: https://raw.githubusercontent.com/dspagnol/motorr-library-test1/main/packages/moto2/v1/topic.v1.yaml
-    topic_sha256: 0f1cdbde2e6806e827e1e977f0fa994d595a3c429da615a611189e273f4812b6
+    topic_sha256: 03dbfe649aadf5257e415a2f9f0352e9acf10d6675dad863809513ca0c576608
   core_compatibility:
     min: 0.0.1
 - code: moto3
@@ -58,7 +53,19 @@ topics:
   package:
     version: 0.1.0
     url: https://raw.githubusercontent.com/dspagnol/motorr-library-test1/main/packages/moto3/v1/topic.v1.yaml
-    topic_sha256: 6e9d88bb939e94268507317a5830484379ce7a3d5e8bf5595d03423058fdd6ea
+    topic_sha256: 90055883183759bc415b4b61653f42c3a353361da85111a93a7c4bd6326ad6c3
+  core_compatibility:
+    min: 0.0.1
+- code: motoe
+  name: MotoE
+  description: The FIM Enel MotoE World Championship (formerly known as the MotoE
+    World Cup) is a class of motorcycle racing that uses only electric motorcycles.
+    The series is sanctioned by the FIM and the inaugural season in 2019 was due to
+    support MotoGP at five of the European circuits.
+  package:
+    version: 0.1.0
+    url: https://raw.githubusercontent.com/dspagnol/motorr-library-test1/main/packages/motoe/v1/topic.v1.yaml
+    topic_sha256: 0a4b40d64f7a1a0394d6551ffff9a5018f07eae875ff67fb9e4b89f5440c8a31
   core_compatibility:
     min: 0.0.1
 - code: motogp
@@ -70,7 +77,7 @@ topics:
   package:
     version: 0.1.0
     url: https://raw.githubusercontent.com/dspagnol/motorr-library-test1/main/packages/motogp/v1/topic.v1.yaml
-    topic_sha256: 772d58d1575fcc2e44826817fdc44f9e0f7cd75dbf15b7f996d4cb35bc4f5142
+    topic_sha256: 41f40e6d1b6128b6fce4ac4c14873ee6347c386cff51963ca1383ace27bb9ca4
   core_compatibility:
     min: 0.0.1
 - code: ufc
@@ -80,6 +87,69 @@ topics:
   package:
     version: 0.1.0
     url: https://raw.githubusercontent.com/dspagnol/motorr-library-test1/main/packages/ufc/v1/topic.v1.yaml
-    topic_sha256: b2564d5d1746a7c521a924b3124e3379f4fb5bbf2adfa1b8899b1937675f5626
+    topic_sha256: 776ccfd96b7110f2a9875ee3288adb82cbfdbfa277dcf32761e3df04ca631538
+  core_compatibility:
+    min: 0.0.1
+- code: wsbk
+  name: WorldSBK
+  description: Superbike World Championship (also known as WorldSBK, SBK, World Superbike,
+    WSB, or WSBK) is a silhouette road racing series based on heavily modified production
+    sports motorcycles.
+  package:
+    version: 0.1.0
+    url: https://raw.githubusercontent.com/dspagnol/motorr-library-test1/main/packages/wsbk/v1/topic.v1.yaml
+    topic_sha256: ce1cf614e5b7de75a718cefdc93a86e30691cefdcc2642c14372867c0cc8a7b4
+  core_compatibility:
+    min: 0.0.1
+- code: wspb
+  name: WorldSPB
+  description: The Sportbike World Championship (or short abbreviated as WorldSPB)
+    is a motorcycle racing competition on paved surfaces, for production-based motorcycles.
+    The class replaced the Supersport 300 World Championship which ran for nine seasons
+    as the support class for the Superbike World Championship from 2017 up to 2025.
+  package:
+    version: 0.1.0
+    url: https://raw.githubusercontent.com/dspagnol/motorr-library-test1/main/packages/wspb/v1/topic.v1.yaml
+    topic_sha256: 32c21d04518222baf4f4fa103f6db1fb1897a949a3a329bbbf2c658791a2df76
+  core_compatibility:
+    min: 0.0.1
+- code: wssp
+  name: WorldSSP
+  description: 'The Supersport World Championship, abbreviated to WorldSSP, is a motorcycle
+    racing competition on hard-surfaced circuits, based on mid-sized sports motorcycles.
+
+    Competition machines were originally based on production-based motorcycles with
+    600 cc to 955 cc engines, depending on the number of cylinders.
+
+    After trials in UK national series British Supersport, from 2022 the regulations
+    have changed to allow eligibility of larger-displacement engines, to reflect the
+    engine sizes being produced and encourage different manufacturers.'
+  package:
+    version: 0.1.0
+    url: https://raw.githubusercontent.com/dspagnol/motorr-library-test1/main/packages/wssp/v1/topic.v1.yaml
+    topic_sha256: 1c6613ec43008132ae7d6fb7a837f452d91c57635e73a505f1cbb2034246a00d
+  core_compatibility:
+    min: 0.0.1
+- code: wssp300
+  name: WorldSSP300
+  description: 'The Supersport 300 World Championship (or short abbreviated as WorldSSP300)
+    is a motorcycle racing competition on paved surfaces, for production-based motorcycles.
+
+    Created in 2017, the championship runs as a support class to the Superbike World
+    Championship.'
+  package:
+    version: 0.1.0
+    url: https://raw.githubusercontent.com/dspagnol/motorr-library-test1/main/packages/wssp300/v1/topic.v1.yaml
+    topic_sha256: fdb0997284ecd9f8a490b4de21bbc1cbeea900f40026d84fda1317ef04318954
+  core_compatibility:
+    min: 0.0.1
+- code: wwcr
+  name: WorldWCR
+  description: The FIM Women's Circuit Racing World Championship (WorldWCR) is the
+    premier female only circuit racing series.
+  package:
+    version: 0.1.0
+    url: https://raw.githubusercontent.com/dspagnol/motorr-library-test1/main/packages/wwcr/v1/topic.v1.yaml
+    topic_sha256: 8616fa0e4933aee8ce2b7c30f37364cb5d4bd51600ee1710a453924cc0edd8e0
   core_compatibility:
     min: 0.0.1

@@ -24,8 +24,9 @@ variables:
         05r2: RACE_2
 schedule:
   schedule_url: https://raw.githubusercontent.com/dspagnol/motorr-schedule-test1/main/bmc
-watch_directory_acquisition:
-  - id: import-dir-motomundo-import-file-watch-directory-selector
+acquisition:
+  - kind: watch_directory
+    id: import-dir-motomundo-import-file-watch-directory-selector
     applies_to:
       event_codes:
         - 01fp1

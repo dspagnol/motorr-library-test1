@@ -13,8 +13,9 @@ topic:
     Las Vegas, Nevada.
 schedule:
   schedule_url: https://raw.githubusercontent.com/dspagnol/motorr-schedule-test1/main/ufc
-torrent_acquisition:
-  - id: torrent_query_1
+acquisition:
+  - kind: torrent
+    id: torrent_query_1
     applies_to:
       event_codes:
         - 01epc
@@ -24,7 +25,8 @@ torrent_acquisition:
     query_template: full event eng
     listing_title_regex: (?i).*Full Event.*Eng.*
     file_regex: (?:.*)|(?:.*(?:\W.*)?\.(?:mkv|mp4)$)
-  - id: torrent_query_2
+  - kind: torrent
+    id: torrent_query_2
     applies_to:
       event_codes:
         - 01epc
@@ -34,7 +36,8 @@ torrent_acquisition:
     query_template: prelims main card en
     listing_title_regex: (?i).*Prelims.*Main Card.*Eng.*
     file_regex: (?:.*)|(?:.*(?:\W.*)?\.(?:mkv|mp4)$)
-  - id: torrent_query_3
+  - kind: torrent
+    id: torrent_query_3
     applies_to:
       event_codes:
         - 01epc

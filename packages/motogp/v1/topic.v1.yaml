@@ -39,10 +39,11 @@ variables:
         08r: Race
 schedule:
   schedule_url: https://raw.githubusercontent.com/dspagnol/motorr-schedule-test1/main/motogp
-torrent_acquisition:
+acquisition:
   # MWR single-session releases (Uindex, LimeTorrents, The Pirate Bay), e.g.
   # "MotoGP 2026 Round21 Portugal FP2 WEB-DL 1080p H264 English-MWR".
-  - id: public_sports
+  - kind: torrent
+    id: public_sports
     applies_to:
       event_codes:
         - 01fp1
@@ -57,7 +58,8 @@ torrent_acquisition:
     file_regex: 'MotoGP ${season.code} Round${round.code} (?:[^/\s]+ )+?${var.mwr_session} (?:[^/\s]+ )*?WEB[- .]DL [^/]*\.(?:mkv|mp4)$'
   # RuTracker weekend bundle with Polsat race files, e.g. "Moto Grand Prix
   # (MotoGP, Moto2, Moto3) 2026 Этап 20 Qatar (Lusail) Спринт, гонки [..., Polsat, ENG/...]".
-  - id: rutracker_polsat
+  - kind: torrent
+    id: rutracker_polsat
     applies_to:
       event_codes:
         - 08r
@@ -65,8 +67,8 @@ torrent_acquisition:
     query_template: motogp ${season.code} ${round.code} eng
     listing_title_regex: 'Moto Grand Prix \(MotoGP, Moto2, Moto3(?:, MotoE)?\) ${season.code} Этап ${round.code} .*гонки.*Polsat.*ENG'
     file_regex: MotoGP\.${season.code}\.Round${round.code}\..+\.Race\.Polsat\..+\.(?:mkv|mp4)$
-watch_directory_acquisition:
-  - id: motomundo-watch
+  - kind: watch_directory
+    id: motomundo-watch
     applies_to:
       event_codes:
         - 01fp1
@@ -77,20 +79,23 @@ watch_directory_acquisition:
         - 07wu
     priority: 10
     relative_path_regex: '[0-9]+\.MotoMundo\.net\.${season.code}\.R${round.code}\.MGP\.(?:[^\.]+\.)?${var.watch_token}\.(?:mp4|mkv)$'
-  - id: motomundo-watch-07wu
+  - kind: watch_directory
+    id: motomundo-watch-07wu
     applies_to:
       event_codes:
         - 07wu
     priority: 10
     relative_path_regex: '[0-9]+\.MotoMundo\.net\.${season.code}\.R${round.code}\.MGP\.(?:[^\.]+\.)?WarmUp\.(?:mp4|mkv)$'
-  - id: motomundo-watch-dorna-vdpass
+  - kind: watch_directory
+    id: motomundo-watch-dorna-vdpass
     applies_to:
       event_codes:
         - 06s
         - 08r
     priority: 10
     relative_path_regex: '[0-9]+\.MotoMundo\.net\.${season.code}\.R${round.code}\.MGP\.(?:[^\.]+\.)?${var.watch_token}(?:-(?:Dorna|VDPass))?\.(?:mp4|mkv)$'
-  - id: motomundo-watch-dazn-provisional
+  - kind: watch_directory
+    id: motomundo-watch-dazn-provisional
     applies_to:
       event_codes:
         - 04q1
@@ -99,14 +104,16 @@ watch_directory_acquisition:
         - 08r
     priority: 60
     relative_path_regex: '[0-9]+\.MotoMundo\.net\.${season.code}\.R${round.code}\.MGP\.(?:[^\.]+\.)?${var.watch_token}-(?:DAZN|Provisional)\.(?:mp4|mkv)$'
-  - id: motomundo-watch-espn-brasil
+  - kind: watch_directory
+    id: motomundo-watch-espn-brasil
     applies_to:
       event_codes:
         - 06s
         - 08r
     priority: 80
     relative_path_regex: '[0-9]+\.MotoMundo\.net\.${season.code}\.R${round.code}\.MGP\.(?:[^\.]+\.)?${var.watch_token}-ESPN_Brasil\.(?:mp4|mkv)$'
-  - id: motomundo-watch-tnt
+  - kind: watch_directory
+    id: motomundo-watch-tnt
     applies_to:
       event_codes:
         - 06s

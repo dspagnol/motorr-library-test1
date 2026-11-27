@@ -29,8 +29,9 @@ variables:
         01p: (?:\.)?Practice
         02sq: Sprint.Qualifying
         03sr: Sprint
-torrent_acquisition:
-  - id: f1-round-search
+acquisition:
+  - kind: torrent
+    id: f1-round-search
     applies_to:
       event_codes:
         - 01p1
