@@ -19,14 +19,13 @@ topic:
     larger-displacement engines, to reflect the engine sizes being produced and encourage different manufacturers.'
 variables:
   watch_token:
-    type: select
-    select:
-      field: event.code
-      values:
-        01p: FP
-        02s: SPole
-        04r1: RACE_1
-        06r2: RACE_2
+    type: select_string
+    template: ${event.code}
+    values:
+      01p: FP
+      02s: SPole
+      04r1: RACE_1
+      06r2: RACE_2
 schedule:
   schedule_url: https://raw.githubusercontent.com/dspagnol/motorr-schedule-test1/main/wssp
 acquisition:

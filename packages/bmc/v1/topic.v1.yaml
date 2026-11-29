@@ -13,15 +13,14 @@ topic:
     motorcycles.
 variables:
   watch_token:
-    type: select
-    select:
-      field: event.code
-      values:
-        01fp1: FP1
-        02fp2: FP2
-        03q: QUALY
-        04r1: RACE_1
-        05r2: RACE_2
+    type: select_string
+    template: ${event.code}
+    values:
+      01fp1: FP1
+      02fp2: FP2
+      03q: QUALY
+      04r1: RACE_1
+      05r2: RACE_2
 schedule:
   schedule_url: https://raw.githubusercontent.com/dspagnol/motorr-schedule-test1/main/bmc
 acquisition:

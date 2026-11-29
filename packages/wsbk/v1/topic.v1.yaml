@@ -13,16 +13,15 @@ topic:
     silhouette road racing series based on heavily modified production sports motorcycles.'
 variables:
   watch_token:
-    type: select
-    select:
-      field: event.code
-      values:
-        01p1: FP1
-        02p2: FP2
-        03p3: FP3
-        04s: SPole
-        05r1: RACE_1
-        06wu: WUP
+    type: select_string
+    template: ${event.code}
+    values:
+      01p1: FP1
+      02p2: FP2
+      03p3: FP3
+      04s: SPole
+      05r1: RACE_1
+      06wu: WUP
 schedule:
   schedule_url: https://raw.githubusercontent.com/dspagnol/motorr-schedule-test1/main/wsbk
 acquisition:

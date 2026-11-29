@@ -17,18 +17,17 @@ schedule:
   schedule_url: https://raw.githubusercontent.com/dspagnol/motorr-schedule-test1/main/f1
 variables:
   session_token:
-    type: select
-    select:
-      field: event.code
-      values:
-        01p1: Free.Practice.One
-        02p2: Free.Practice.Two
-        03p3: Free.Practice.Three
-        04q: Qualifying
-        05r: Race
-        01p: (?:\.)?Practice
-        02sq: Sprint.Qualifying
-        03sr: Sprint
+    type: select_string
+    template: ${event.code}
+    values:
+      01p1: Free.Practice.One
+      02p2: Free.Practice.Two
+      03p3: Free.Practice.Three
+      04q: Qualifying
+      05r: Race
+      01p: (?:\.)?Practice
+      02sq: Sprint.Qualifying
+      03sr: Sprint
 acquisition:
   - kind: torrent
     id: f1-round-search
