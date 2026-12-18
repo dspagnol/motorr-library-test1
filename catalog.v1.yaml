@@ -10,6 +10,9 @@ topics:
     topic_sha256: b71a8995c1fb1f0c5eb6396943d4c6001090fe9467dc229bf8e7f8d4aaf709bd
   core_compatibility:
     min: 0.0.1
+  poster:
+    url: https://raw.githubusercontent.com/dspagnol/motorr-library-test1/main/packages/bmc/poster.svg
+    sha256: 88525c0a7e5d292f0baaafc63c84eb505f287ab52759f942a2692160ab190e87
 - code: f1
   name: Formula One
   description: 'Formula One (F1) is the highest class of worldwide racing for open-wheel
@@ -24,6 +27,9 @@ topics:
     topic_sha256: bff002c21699c5a8a3e3ecc5fe00b7d5e4c17a0105b320629f43fa0532166729
   core_compatibility:
     min: 0.0.1
+  poster:
+    url: https://raw.githubusercontent.com/dspagnol/motorr-library-test1/main/packages/f1/poster.svg
+    sha256: ba5c0b1ceb46bf52b71f00521f717eb0e5dd991485e91416aaded90a1a1d44f2
 - code: invictafc
   name: Invicta FC
   description: Invicta Fighting Championships, also known as Invicta FC, is an American
@@ -36,6 +42,9 @@ topics:
     topic_sha256: 6527af397cdb292595cb6e420a62a11848549b6e1f7e49cde57d2d74eb2666b0
   core_compatibility:
     min: 0.0.1
+  poster:
+    url: https://raw.githubusercontent.com/dspagnol/motorr-library-test1/main/packages/invictafc/poster.svg
+    sha256: 15f48b48f2655b4c7989f0801521f71800ec12735c476ecb11f8d88f0c07383a
 - code: moto2
   name: Moto2
   description: FIM Moto2 World Championship is the intermediate class of the Fédération
@@ -46,6 +55,9 @@ topics:
     topic_sha256: 0a26e898081af2102cbd2198c63ada7f6df0570880b8b3af610188a482bfce62
   core_compatibility:
     min: 0.0.1
+  poster:
+    url: https://raw.githubusercontent.com/dspagnol/motorr-library-test1/main/packages/moto2/poster.svg
+    sha256: 6dcfbaa228b188aab30a109c097a6706076abe4a9303a5bc02756ad9e0578b7c
 - code: moto3
   name: Moto3
   description: FIM Moto3 World Championship is the lightweight class of the Fédération
@@ -56,6 +68,9 @@ topics:
     topic_sha256: ef7e36e16ae0ddbaba2639b23619c5f50e133310ef708a5e8db870c7aa9076ec
   core_compatibility:
     min: 0.0.1
+  poster:
+    url: https://raw.githubusercontent.com/dspagnol/motorr-library-test1/main/packages/moto3/poster.svg
+    sha256: e16d6b3eac9c8f97ea3a1cb7ef2c96ef4cedafa579dda8d77e308d2731492193
 - code: motoe
   name: MotoE
   description: The FIM Enel MotoE World Championship (formerly known as the MotoE
@@ -68,6 +83,9 @@ topics:
     topic_sha256: 0a4b40d64f7a1a0394d6551ffff9a5018f07eae875ff67fb9e4b89f5440c8a31
   core_compatibility:
     min: 0.0.1
+  poster:
+    url: https://raw.githubusercontent.com/dspagnol/motorr-library-test1/main/packages/motoe/poster.svg
+    sha256: d13ae2e368902ba85e54b6b6b41ca8c4d32c94d4ba6931270eb8c7a2fe5ee9a1
 - code: motogp
   name: MotoGP
   description: The MotoGP World Championship is the premier class of motorcycle road
@@ -80,6 +98,9 @@ topics:
     topic_sha256: 41b8a5066ef2d24593cb8223c02511731e4dcd65469744bee93ae818c07878cc
   core_compatibility:
     min: 0.0.1
+  poster:
+    url: https://raw.githubusercontent.com/dspagnol/motorr-library-test1/main/packages/motogp/poster.svg
+    sha256: 0f476025a51d813fb032be644a382de4bc94e5668d86195206df45235fe0e421
 - code: ufc
   name: UFC
   description: The Ultimate Fighting Championship (UFC) is an American mixed martial
@@ -90,6 +111,9 @@ topics:
     topic_sha256: e6edcb76d11b0c70a2381e92fe3837585066750f25a13f419cb6f1d05377b44d
   core_compatibility:
     min: 0.0.1
+  poster:
+    url: https://raw.githubusercontent.com/dspagnol/motorr-library-test1/main/packages/ufc/poster.svg
+    sha256: d89fd69ef88a3e1d0af8e9d9fd0a366f9977c21a0e26d0f3aa8e96da5a8e8e80
 - code: wsbk
   name: WorldSBK
   description: Superbike World Championship (also known as WorldSBK, SBK, World Superbike,
@@ -101,6 +125,9 @@ topics:
     topic_sha256: aa09586785d18d7ef54e2e438f03f674009ea16cfbb6a6ae3dd1ec878c05fb4c
   core_compatibility:
     min: 0.0.1
+  poster:
+    url: https://raw.githubusercontent.com/dspagnol/motorr-library-test1/main/packages/wsbk/poster.svg
+    sha256: 164380c66e889c9cc2a54e1f11f9bd37527e6ea48bd0234bcf0c9acec7d7f2b7
 - code: wspb
   name: WorldSPB
   description: The Sportbike World Championship (or short abbreviated as WorldSPB)
@@ -113,6 +140,9 @@ topics:
     topic_sha256: 7125469874c20be6f3ab15bff51808f634a4730ca5e7a403e24fc5b15c7512db
   core_compatibility:
     min: 0.0.1
+  poster:
+    url: https://raw.githubusercontent.com/dspagnol/motorr-library-test1/main/packages/wspb/poster.svg
+    sha256: 9d43e8a0e5593a70ced27cb4658e80bba90e8d8e27be59b32ab5ad242b4c8d40
 - code: wssp
   name: WorldSSP
   description: 'The Supersport World Championship, abbreviated to WorldSSP, is a motorcycle
@@ -130,6 +160,9 @@ topics:
     topic_sha256: a78ea5cf0fb28cd02349e01ae214ba4880cb03f64a6c166853d9ca42347aef12
   core_compatibility:
     min: 0.0.1
+  poster:
+    url: https://raw.githubusercontent.com/dspagnol/motorr-library-test1/main/packages/wssp/poster.svg
+    sha256: 4fe5c41b0b7b98b71d17cef333e878ad6b11bedc9bfeeb1f4602169ff81df7b5
 - code: wssp300
   name: WorldSSP300
   description: 'The Supersport 300 World Championship (or short abbreviated as WorldSSP300)
@@ -143,6 +176,9 @@ topics:
     topic_sha256: fdb0997284ecd9f8a490b4de21bbc1cbeea900f40026d84fda1317ef04318954
   core_compatibility:
     min: 0.0.1
+  poster:
+    url: https://raw.githubusercontent.com/dspagnol/motorr-library-test1/main/packages/wssp300/poster.svg
+    sha256: 967d38a0fe5a40b77032dcbe53da02aafdcc6fec77825faafdc71fa83c0c38cb
 - code: wwcr
   name: WorldWCR
   description: The FIM Women's Circuit Racing World Championship (WorldWCR) is the
@@ -153,3 +189,6 @@ topics:
     topic_sha256: c5a1d7d884d2da2e1d188f1b76437fb25107ccde7c9c551ec1c9008dffb495ed
   core_compatibility:
     min: 0.0.1
+  poster:
+    url: https://raw.githubusercontent.com/dspagnol/motorr-library-test1/main/packages/wwcr/poster.svg
+    sha256: 5fc3a02e83d61606e6783072219a6437be67d9929fd179dcb9a8c4daaba21075
