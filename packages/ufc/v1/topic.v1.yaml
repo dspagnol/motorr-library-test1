@@ -22,13 +22,14 @@ variables:
     operations:
       - extract: '^[^:]+'
       - lower
+  # A regex for the card name in a file name; "Prelims" must not take the "Early Prelims" file.
   card_name:
-    type: select_string
+    type: select_regex
     template: ${event.code}
     values:
-      01epc: Early Prelims
-      02pc: Prelims
-      03mc: Main Card
+      01epc: Early\WPrelims
+      02pc: (?<!Early\W)Prelims
+      03mc: Main\WCard
 acquisition:
   - kind: torrent
     id: ufc-event-search
@@ -40,5 +41,6 @@ acquisition:
     priority: 50
     query_template: ${var.event_title} 1080p
     listing_title_regex: (?i)^${var.event_title}\b.*
-    file_regex: /${var.card_name}\.(?:mkv|mp4)$
+    # The card name anywhere in the file name, e.g. "UFC 335 Prelims 1080P WEB-DL.mp4".
+    file_regex: \b${var.card_name}\b[^/]*\.(?:mkv|mp4)$
 ...

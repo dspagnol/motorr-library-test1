@@ -87,7 +87,7 @@ topics:
   package:
     version: 0.1.0
     url: https://raw.githubusercontent.com/dspagnol/motorr-library-test1/main/packages/ufc/v1/topic.v1.yaml
-    topic_sha256: d53be5e6f9102581c07bf0d49bc94e62cec43b0cf9585e8c0aa707b13e6f855d
+    topic_sha256: e6edcb76d11b0c70a2381e92fe3837585066750f25a13f419cb6f1d05377b44d
   core_compatibility:
     min: 0.0.1
 - code: wsbk
