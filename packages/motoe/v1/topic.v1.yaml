@@ -5,57 +5,26 @@ package:
   code: motoe
   version: 0.1.0
 core_compatibility:
-  min: 0.0.1
+  min: 0.1.0
 topic:
   code: motoe
   name: MotoE
   description: The FIM Enel MotoE World Championship (formerly known as the MotoE World Cup) is a class of motorcycle racing
     that uses only electric motorcycles. The series is sanctioned by the FIM and the inaugural season in 2019 was due to support
     MotoGP at five of the European circuits.
+  event_types:
+    - code: 01fp
+      name: Free Practice
+    - code: 02p
+      name: Practice
+    - code: 03q1
+      name: Qualifying 1
+    - code: 04q2
+      name: Qualifying 2
+    - code: 05r1
+      name: Race 1
+    - code: 06r2
+      name: Race 2
 schedule:
   schedule_url: https://raw.githubusercontent.com/dspagnol/motorr-schedule-test1/main/motoe
-acquisition:
-  - kind: torrent
-    id: torrent_query-01fp
-    applies_to:
-      event_codes:
-        - 01fp
-        - 02p
-    priority: 50
-    query_template: motoe ${season.code} round${round.code}
-    file_regex: (?:(?:[0-9]{2}\. MotoE/[0-9]{2}[a-z]?\.ME\..+\.${season.code}\.?\.(?:1080p|720p).+\.mkv)|(?:[0-9]{2}\. MotoE/[0-9]{2}[\.\-](?:MotoMundo\.)?${season.code}\.R${round.code}\..+-(?:ME\.)??(?:\.?\[RU\])?\.(?:mkv|mp4)))$
-  - kind: torrent
-    id: torrent_query-03q1
-    applies_to:
-      event_codes:
-        - 03q1
-    priority: 50
-    query_template: motoe ${season.code} round${round.code}
-    file_regex: (?:(?:[0-9]{2}\. MotoE/[0-9]{2}[a-z]?\.ME\..+\.${season.code}\.Q1\.(?:1080p|720p).+\.mkv)|(?:[0-9]{2}\. MotoE/[0-9]{2}[\.\-](?:MotoMundo\.)?${season.code}\.R${round.code}\..+-(?:ME\.)?Q1(?:\.?\[RU\])?\.(?:mkv|mp4)))$
-  - kind: torrent
-    id: torrent_query-04q2
-    applies_to:
-      event_codes:
-        - 04q2
-    priority: 50
-    query_template: motoe ${season.code} round${round.code}
-    file_regex: (?:(?:[0-9]{2}\. MotoE/[0-9]{2}[a-z]?\.ME\..+\.${season.code}\.Q2\.(?:1080p|720p).+\.mkv)|(?:[0-9]{2}\. MotoE/[0-9]{2}[\.\-](?:MotoMundo\.)?${season.code}\.R${round.code}\..+-(?:ME\.)?Q2(?:\.?\[RU\])?\.(?:mkv|mp4)))$
-  - kind: torrent
-    id: torrent_query-05r1
-    applies_to:
-      event_codes:
-        - 05r1
-    priority: 50
-    query_template: motoe ${season.code} round${round.code}
-    file_regex: (?:(?:[0-9]{2}\. MotoE/[0-9]{2}[a-z]?\.ME\..+\.${season.code}\.RACE1\.(?:1080p|720p).+\.mkv)|(?:[0-9]{2}\.
-      MotoE/[0-9]{2}[\.\-](?:MotoMundo\.)?${season.code}\.R${round.code}\..+-(?:ME\.)?Race1(?:\.?\[RU\])?\.(?:mkv|mp4)))$
-  - kind: torrent
-    id: torrent_query-06r2
-    applies_to:
-      event_codes:
-        - 06r2
-    priority: 50
-    query_template: motoe ${season.code} round${round.code}
-    file_regex: (?:(?:[0-9]{2}\. MotoE/[0-9]{2}[a-z]?\.ME\..+\.${season.code}\.RACE2\.(?:1080p|720p).+\.mkv)|(?:[0-9]{2}\.
-      MotoE/[0-9]{2}[\.\-](?:MotoMundo\.)?${season.code}\.R${round.code}\..+-(?:ME\.)?Race2(?:\.?\[RU\])?\.(?:mkv|mp4)))$
 ...

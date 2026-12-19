@@ -5,7 +5,7 @@ package:
   code: wssp
   version: 0.1.0
 core_compatibility:
-  min: 0.0.1
+  min: 0.1.0
 topic:
   code: wssp
   name: WorldSSP
@@ -17,6 +17,19 @@ topic:
 
     After trials in UK national series British Supersport, from 2022 the regulations have changed to allow eligibility of
     larger-displacement engines, to reflect the engine sizes being produced and encourage different manufacturers.'
+  event_types:
+    - code: 01p
+      name: Practice
+    - code: 02s
+      name: Superpole
+    - code: 03wu1
+      name: Warm Up 1
+    - code: 04r1
+      name: Race 1
+    - code: 05wu2
+      name: Warm Up 2
+    - code: 06r2
+      name: Race 2
 variables:
   watch_token:
     type: select_string
@@ -35,7 +48,8 @@ acquisition:
       event_codes:
         - 01p
     priority: 50
-    query_template: wssp ${season.code} round${round.code}
+    query_template: wsbk ${season.code} ${round.code} eng
+    listing_title_regex: 'WSBK(?:\W|\W.*\W)${season.code}(?:\W|\W.*\W)${round.code}(?:\W|\W.*\W).*(?:\W|\W.*\W)ENG'
     file_regex: (?:(?:[0-9]{2}\. (?:SSP600|WSSP)/[0-9]{2} - SSP600\.${season.code}\.${round.code}\..+\.Grand\.Prix\.(?:Free\.)?Practice\.(?:ZXX.|ENGLISH.|MULTi.)+(?:1080p|720p)\..+.(?:mkv|mp4))|(?:[0-9]{2}\.
       (?:SSP600|WSSP)/[0-9]{2}\.MotoMundo-WSSP\.${season.code}\.R${round.code}\..+\.FP\.mp4))$
   - kind: torrent
@@ -44,7 +58,8 @@ acquisition:
       event_codes:
         - 02s
     priority: 50
-    query_template: wssp ${season.code} round${round.code}
+    query_template: wsbk ${season.code} ${round.code} eng
+    listing_title_regex: 'WSBK(?:\W|\W.*\W)${season.code}(?:\W|\W.*\W)${round.code}(?:\W|\W.*\W).*(?:\W|\W.*\W)ENG'
     file_regex: (?:(?:[0-9]{2}\. (?:SSP600|WSSP)/[0-9]{2} - SSP600\.${season.code}\.${round.code}\..+\.Grand\.Prix\.Superpole\.(?:ZXX.|ENGLISH.|MULTi.)+(?:1080p|720p)\..+.(?:mkv|mp4))|(?:[0-9]{2}\.
       (?:SSP600|WSSP)/[0-9]{2}\.MotoMundo-WSSP\.${season.code}\.R${round.code}\..+\.SPole\.mp4))$
   - kind: torrent
@@ -53,7 +68,8 @@ acquisition:
       event_codes:
         - 03wu1
     priority: 50
-    query_template: wssp ${season.code} round${round.code}
+    query_template: wsbk ${season.code} ${round.code} eng
+    listing_title_regex: 'WSBK(?:\W|\W.*\W)${season.code}(?:\W|\W.*\W)${round.code}(?:\W|\W.*\W).*(?:\W|\W.*\W)ENG'
     file_regex: (?:(?:[0-9]{2}\. (?:SSP600|WSSP)/[0-9]{2} - SSP600\.${season.code}\.${round.code}\..+\.Grand\.Prix\.Warm(?:ing)?.Up\.(?:1|One)\.(?:ZXX.|ENGLISH.|MULTi.)+(?:1080p|720p)\..+.(?:mkv|mp4))|(?:[0-9]{2}\.
       (?:SSP600|WSSP)/[0-9]{2}\.MotoMundo-WSSP\.${season.code}\.R${round.code}\..+\.WUP1\.mp4))$
   - kind: torrent
@@ -62,7 +78,8 @@ acquisition:
       event_codes:
         - 04r1
     priority: 50
-    query_template: wssp ${season.code} round${round.code}
+    query_template: wsbk ${season.code} ${round.code} eng
+    listing_title_regex: 'WSBK(?:\W|\W.*\W)${season.code}(?:\W|\W.*\W)${round.code}(?:\W|\W.*\W).*(?:\W|\W.*\W)ENG'
     file_regex: (?:(?:[0-9]{2}\. (?:SSP600|WSSP)/[0-9]{2} - SSP600\.${season.code}\.${round.code}\..+\.Grand\.Prix\.Race\.(?:1|One)\.(?:ZXX.|ENGLISH.|MULTi.)+(?:1080p|720p)\..+.(?:mkv|mp4))|(?:[0-9]{2}\.
       (?:SSP600|WSSP)/[0-9]{2}\.MotoMundo-WSSP\.${season.code}\.R${round.code}\..+\.Race1\.mp4))$
   - kind: torrent
@@ -71,7 +88,8 @@ acquisition:
       event_codes:
         - 05wu2
     priority: 50
-    query_template: wssp ${season.code} round${round.code}
+    query_template: wsbk ${season.code} ${round.code} eng
+    listing_title_regex: 'WSBK(?:\W|\W.*\W)${season.code}(?:\W|\W.*\W)${round.code}(?:\W|\W.*\W).*(?:\W|\W.*\W)ENG'
     file_regex: (?:(?:[0-9]{2}\. (?:SSP600|WSSP)/[0-9]{2} - SSP600\.${season.code}\.${round.code}\..+\.Grand\.Prix\.Warm(?:ing)?.Up\.(?:2|Two)\.(?:ZXX.|ENGLISH.|MULTi.)+(?:1080p|720p)\..+.(?:mkv|mp4))|(?:[0-9]{2}\.
       (?:SSP600|WSSP)/[0-9]{2}\.MotoMundo-WSSP\.${season.code}\.R${round.code}\..+\.WUP2\.mp4))$
   - kind: torrent
@@ -80,7 +98,8 @@ acquisition:
       event_codes:
         - 06r2
     priority: 50
-    query_template: wssp ${season.code} round${round.code}
+    query_template: wsbk ${season.code} ${round.code} eng
+    listing_title_regex: 'WSBK(?:\W|\W.*\W)${season.code}(?:\W|\W.*\W)${round.code}(?:\W|\W.*\W).*(?:\W|\W.*\W)ENG'
     file_regex: (?:(?:[0-9]{2}\. (?:SSP600|WSSP)/[0-9]{2} - SSP600\.${season.code}\.${round.code}\..+\.Grand\.Prix\.Race\.(?:2|Two)\.(?:ZXX.|ENGLISH.|MULTi.)+(?:1080p|720p)\..+.(?:mkv|mp4))|(?:[0-9]{2}\.
       (?:SSP600|WSSP)/[0-9]{2}\.MotoMundo-WSSP\.${season.code}\.R${round.code}\..+\.Race2\.mp4))$
   - kind: watch_directory

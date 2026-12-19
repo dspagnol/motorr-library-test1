@@ -5,12 +5,23 @@ package:
   code: bmc
   version: 0.1.0
 core_compatibility:
-  min: 0.0.1
+  min: 0.1.0
 topic:
   code: bmc
   name: Bagger World Cup
   description: The FIM Harley-Davidson Bagger World Cup is a class of motorcycle racing that uses only Harley-Davidson Bagger
     motorcycles.
+  event_types:
+    - code: 01fp1
+      name: Free Practice 1
+    - code: 02fp2
+      name: Free Practice 2
+    - code: 03q
+      name: Qualifying
+    - code: 04r1
+      name: Race 1
+    - code: 05r2
+      name: Race 2
 variables:
   watch_token:
     type: select_string

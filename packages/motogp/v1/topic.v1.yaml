@@ -5,13 +5,30 @@ package:
   code: motogp
   version: 0.1.0
 core_compatibility:
-  min: 0.0.1
+  min: 0.1.0
 topic:
   code: motogp
   name: MotoGP
   description: The MotoGP World Championship is the premier class of motorcycle road racing events held on road circuits sanctioned
     by the Fédération Internationale de Motocyclisme (FIM). It is the top division of the FIM Road Racing World Championship
     Grand Prix.
+  event_types:
+    - code: 01fp1
+      name: Free Practice 1
+    - code: 02p
+      name: Practice
+    - code: 03fp2
+      name: Free Practice 2
+    - code: 04q1
+      name: Qualifying 1
+    - code: 05q2
+      name: Qualifying 2
+    - code: 06s
+      name: Sprint
+    - code: 07wu
+      name: Warm Up
+    - code: 08r
+      name: Race
 variables:
   watch_token:
     type: select_string

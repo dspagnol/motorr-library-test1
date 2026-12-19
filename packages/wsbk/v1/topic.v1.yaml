@@ -5,12 +5,29 @@ package:
   code: wsbk
   version: 0.1.0
 core_compatibility:
-  min: 0.0.1
+  min: 0.1.0
 topic:
   code: wsbk
   name: WorldSBK
   description: 'Superbike World Championship (also known as WorldSBK, SBK, World Superbike, WSB, or WSBK) is a
     silhouette road racing series based on heavily modified production sports motorcycles.'
+  event_types:
+    - code: 01p1
+      name: Practice 1
+    - code: 02p2
+      name: Practice 2
+    - code: 03p3
+      name: Practice 3
+    - code: 04s
+      name: Superpole
+    - code: 05r1
+      name: Race 1
+    - code: 06wu
+      name: Warm Up
+    - code: 07sr
+      name: Superpole Race
+    - code: 08r2
+      name: Race 2
 variables:
   watch_token:
     type: select_string
@@ -190,82 +207,6 @@ acquisition:
     priority: 50
     query_template: wsbk ${season.code} round${round.code}
     listing_title_regex: WSBK ${season.code} Round${round.code} .+ Race Two WEB-DL .*
-    file_regex: (?:[0-9]{2}\. W?SBK/(?:(?:[0-9]{2} - SBK\.${season.code}\.${round.code}\..+\.Grand\.Prix\.Race\.(?:2|Two)\.(?:ZXX.|ENGLISH.|MULTi.)+(?:1080p|720p)\..+.(?:mkv|mp4))|(?:[0-9]{2}\.MotoMundo-WSBK\.${season.code}\.R${round.code}\..+\.Race2\.mp4))$)|(?:WSBK
-      ${season.code} Round${round.code} .+ Race Two WEB-DL .*.*/WSBK ${season.code} Round${round.code} .+ Race Two WEB-DL
-      .*.*\.mkv)
-  - kind: torrent
-    id: torrent_query-01p1
-    applies_to:
-      event_codes:
-        - 01p1
-    priority: 50
-    query_template: wsbk ${season.code} round${round.code}
-    file_regex: (?:[0-9]{2}\. W?SBK/(?:(?:[0-9]{2} - SBK\.${season.code}\.${round.code}\..+\.Grand\.Prix\.Practice\.(?:1|One)\.(?:ZXX.|ENGLISH.|MULTi.)+(?:1080p|720p)\..+.(?:mkv|mp4))|(?:[0-9]{2}\.MotoMundo-WSBK\.${season.code}\.R${round.code}\..+\.FP1\.mp4))$)|(?:WSBK
-      ${season.code} Round${round.code} .+ FP1 WEB-DL .*.*/WSBK ${season.code} Round${round.code} .+ FP1 WEB-DL .*.*\.mkv)
-  - kind: torrent
-    id: torrent_query-02p2
-    applies_to:
-      event_codes:
-        - 02p2
-    priority: 50
-    query_template: wsbk ${season.code} round${round.code}
-    file_regex: (?:[0-9]{2}\. W?SBK/(?:(?:[0-9]{2} - SBK\.${season.code}\.${round.code}\..+\.Grand\.Prix\.Practice\.(?:2|Two)\.(?:ZXX.|ENGLISH.|MULTi.)+(?:1080p|720p)\..+.(?:mkv|mp4))|(?:[0-9]{2}\.MotoMundo-WSBK\.${season.code}\.R${round.code}\..+\.FP2\.mp4))$)|(?:WSBK
-      ${season.code} Round${round.code} .+ FP2 WEB-DL .*.*/WSBK ${season.code} Round${round.code} .+ FP2 WEB-DL .*.*\.mkv)
-  - kind: torrent
-    id: torrent_query-03p3
-    applies_to:
-      event_codes:
-        - 03p3
-    priority: 50
-    query_template: wsbk ${season.code} round${round.code}
-    file_regex: (?:[0-9]{2}\. W?SBK/(?:(?:[0-9]{2} - SBK\.${season.code}\.${round.code}\..+\.Grand\.Prix\.Practice\.(?:3|Three)\.(?:ZXX.|ENGLISH.|MULTi.)+(?:1080p|720p)\..+.(?:mkv|mp4))|(?:[0-9]{2}\.MotoMundo-WSBK\.${season.code}\.R${round.code}\..+\.FP3\.mp4))$)|(?:WSBK
-      ${season.code} Round${round.code} .+ FP3 WEB-DL .*.*/WSBK ${season.code} Round${round.code} .+ FP3 WEB-DL .*.*\.mkv)
-  - kind: torrent
-    id: torrent_query-04s
-    applies_to:
-      event_codes:
-        - 04s
-    priority: 50
-    query_template: wsbk ${season.code} round${round.code}
-    file_regex: (?:[0-9]{2}\. W?SBK/(?:(?:[0-9]{2} - SBK\.${season.code}\.${round.code}\..+\.Grand\.Prix\.Superpole\.(?:ZXX.|ENGLISH.|MULTi.)+(?:1080p|720p)\..+.(?:mkv|mp4))|(?:[0-9]{2}\.MotoMundo-WSBK\.${season.code}\.R${round.code}\..+\.SPole\.mp4))$)|(?:WSBK
-      ${season.code} Round${round.code} .+ Superpole WEB-DL .*.*/WSBK ${season.code} Round${round.code} .+ Superpole WEB-DL
-      .*.*\.mkv)
-  - kind: torrent
-    id: torrent_query-05r1
-    applies_to:
-      event_codes:
-        - 05r1
-    priority: 50
-    query_template: wsbk ${season.code} round${round.code}
-    file_regex: (?:[0-9]{2}\. W?SBK/(?:(?:[0-9]{2} - SBK\.${season.code}\.${round.code}\..+\.Grand\.Prix\.Race\.(?:1|One)\.(?:ZXX.|ENGLISH.|MULTi.)+(?:1080p|720p)\..+.(?:mkv|mp4))|(?:[0-9]{2}\.MotoMundo-WSBK\.${season.code}\.R${round.code}\..+\.Race1\.mp4))$)|(?:WSBK
-      ${season.code} Round${round.code} .+ Race One WEB-DL .*.*/WSBK ${season.code} Round${round.code} .+ Race One WEB-DL
-      .*.*\.mkv)
-  - kind: torrent
-    id: torrent_query-06wu
-    applies_to:
-      event_codes:
-        - 06wu
-    priority: 50
-    query_template: wsbk ${season.code} round${round.code}
-    file_regex: (?:[0-9]{2}\. W?SBK/(?:(?:[0-9]{2} - SBK\.${season.code}\.${round.code}\..+\.Grand\.Prix\.Warm(?:ing)?.Up\.(?:ZXX.|ENGLISH.|MULTi.)+(?:1080p|720p)\..+.(?:mkv|mp4))|(?:[0-9]{2}\.MotoMundo-WSBK\.${season.code}\.R${round.code}\..+\.WUP\.mp4))$)|(?:WSBK
-      ${season.code} Round${round.code} .+ Warm Up WEB-DL .*.*/WSBK ${season.code} Round${round.code} .+ Warm Up WEB-DL .*.*\.mkv)
-  - kind: torrent
-    id: torrent_query-07sr
-    applies_to:
-      event_codes:
-        - 07sr
-    priority: 50
-    query_template: wsbk ${season.code} round${round.code}
-    file_regex: (?:[0-9]{2}\. W?SBK/(?:(?:[0-9]{2} - SBK\.${season.code}\.${round.code}\..+\.Grand\.Prix\.Superpole\.Race\.(?:ZXX.|ENGLISH.|MULTi.)+(?:1080p|720p)\..+.(?:mkv|mp4))|(?:[0-9]{2}\.MotoMundo-WSBK\.${season.code}\.R${round.code}\..+\.SPRace\.mp4))$)|(?:WSBK
-      ${season.code} Round${round.code} .+ Superpole Race WEB-DL .*.*/WSBK ${season.code} Round${round.code} .+ Superpole
-      Race WEB-DL .*.*\.mkv)
-  - kind: torrent
-    id: torrent_query-08r2
-    applies_to:
-      event_codes:
-        - 08r2
-    priority: 50
-    query_template: wsbk ${season.code} round${round.code}
     file_regex: (?:[0-9]{2}\. W?SBK/(?:(?:[0-9]{2} - SBK\.${season.code}\.${round.code}\..+\.Grand\.Prix\.Race\.(?:2|Two)\.(?:ZXX.|ENGLISH.|MULTi.)+(?:1080p|720p)\..+.(?:mkv|mp4))|(?:[0-9]{2}\.MotoMundo-WSBK\.${season.code}\.R${round.code}\..+\.Race2\.mp4))$)|(?:WSBK
       ${season.code} Round${round.code} .+ Race Two WEB-DL .*.*/WSBK ${season.code} Round${round.code} .+ Race Two WEB-DL
       .*.*\.mkv)

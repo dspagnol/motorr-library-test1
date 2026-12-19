@@ -5,12 +5,19 @@ package:
   code: ufc
   version: 0.1.0
 core_compatibility:
-  min: 0.0.1
+  min: 0.1.0
 topic:
   code: ufc
   name: UFC
   description: The Ultimate Fighting Championship (UFC) is an American mixed martial arts (MMA) promotion company based in
     Las Vegas, Nevada.
+  event_types:
+    - code: 01epc
+      name: Early-Preliminary Card
+    - code: 02pc
+      name: Preliminary Card
+    - code: 03mc
+      name: Main Card
 schedule:
   schedule_url: https://raw.githubusercontent.com/dspagnol/motorr-schedule-test1/main/ufc
 variables:

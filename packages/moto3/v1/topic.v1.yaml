@@ -5,12 +5,25 @@ package:
   code: moto3
   version: 0.1.0
 core_compatibility:
-  min: 0.0.1
+  min: 0.1.0
 topic:
   code: moto3
   name: Moto3
   description: FIM Moto3 World Championship is the lightweight class of the Fédération Internationale de Motocyclisme (FIM)
     Road Racing World Championship.
+  event_types:
+    - code: 01fp1
+      name: Free Practice 1
+    - code: 02p
+      name: Practice
+    - code: 03fp2
+      name: Free Practice 2
+    - code: 04q1
+      name: Qualifying 1
+    - code: 05q2
+      name: Qualifying 2
+    - code: 06r
+      name: Race
 variables:
   watch_token:
     type: select_string
