@@ -52,7 +52,7 @@ topics:
   package:
     version: 0.1.0
     url: https://raw.githubusercontent.com/dspagnol/motorr-library-test1/main/packages/moto2/v1/topic.v1.yaml
-    topic_sha256: 8c6d309faceb2791008e358295028663979ac530f621a9ed37b38d6e85b72e5a
+    topic_sha256: 84784e538f25b109e4c84edf85e7a79ee71a3bdb3bfe4508540749a08921ec57
   core_compatibility:
     min: 0.1.0
   poster:
@@ -65,7 +65,7 @@ topics:
   package:
     version: 0.1.0
     url: https://raw.githubusercontent.com/dspagnol/motorr-library-test1/main/packages/moto3/v1/topic.v1.yaml
-    topic_sha256: 2f9623a158e6bff2e088bd91568b39c715a5c6ab82d1c51503ae318ed698db20
+    topic_sha256: 614802ea75d1370b0ec5f6cd85b05bd799db29e07a9c10ce9e37d26aed506cb4
   core_compatibility:
     min: 0.1.0
   poster:
@@ -80,7 +80,7 @@ topics:
   package:
     version: 0.1.0
     url: https://raw.githubusercontent.com/dspagnol/motorr-library-test1/main/packages/motoe/v1/topic.v1.yaml
-    topic_sha256: 47a081e6552db41788d9500a04da8a14181757288c0b8602221898e7263ff944
+    topic_sha256: 0e1ee51a60b03f8a7cf821b2859e3f1f97ced4995f8df6e88af1a949f02a44a5
   core_compatibility:
     min: 0.1.0
   poster:
@@ -95,7 +95,7 @@ topics:
   package:
     version: 0.1.0
     url: https://raw.githubusercontent.com/dspagnol/motorr-library-test1/main/packages/motogp/v1/topic.v1.yaml
-    topic_sha256: 02bdc07fc28d9599a629a5b60c1948e8a21aeff3686a2b71733a0e5699513e75
+    topic_sha256: 5c98ee9d8d0f259a26a55b6b72096a980adff4a078f12a1134f189e12fbe8da2
   core_compatibility:
     min: 0.1.0
   poster:
@@ -122,7 +122,7 @@ topics:
   package:
     version: 0.1.0
     url: https://raw.githubusercontent.com/dspagnol/motorr-library-test1/main/packages/wsbk/v1/topic.v1.yaml
-    topic_sha256: af7e39cd50f65512c6c0edc4469d05d107dfb4f81ceaa5eb4f5a90734ccd89a3
+    topic_sha256: 0c511069f08fffcb1aa8e69d4aa8175d5890d7bfebc4ff29412624bc95a451cb
   core_compatibility:
     min: 0.1.0
   poster:
@@ -137,7 +137,7 @@ topics:
   package:
     version: 0.1.0
     url: https://raw.githubusercontent.com/dspagnol/motorr-library-test1/main/packages/wspb/v1/topic.v1.yaml
-    topic_sha256: 64b4e173da63485125659c2d89fff3ccba88795fe4033add700151fd8f7bf504
+    topic_sha256: 14daeb976d7beb1df98f9c984bc39b14d328a3abcb8155f0c9b953ab596663f6
   core_compatibility:
     min: 0.1.0
   poster:
@@ -157,7 +157,7 @@ topics:
   package:
     version: 0.1.0
     url: https://raw.githubusercontent.com/dspagnol/motorr-library-test1/main/packages/wssp/v1/topic.v1.yaml
-    topic_sha256: e3142fee32e2190635f71f6e1bd5c9ab78009ff3b94b21b45be912b44689b6f2
+    topic_sha256: c542e0499151153936c344e0f39b21202332543aa84fb4fc098bf182eb4b598f
   core_compatibility:
     min: 0.1.0
   poster:
@@ -173,7 +173,7 @@ topics:
   package:
     version: 0.1.0
     url: https://raw.githubusercontent.com/dspagnol/motorr-library-test1/main/packages/wssp300/v1/topic.v1.yaml
-    topic_sha256: 9cb51181eb4bf3f1d8a4c2a0d2b45cd87eab371bc62cda4e68f5a2a493e76c3a
+    topic_sha256: 81fd8d87fb199762fd8a2e8e023baa6c4ddcac618f3e94e36a5f4753ab1e9de7
   core_compatibility:
     min: 0.1.0
   poster:
@@ -186,7 +186,7 @@ topics:
   package:
     version: 0.1.0
     url: https://raw.githubusercontent.com/dspagnol/motorr-library-test1/main/packages/wwcr/v1/topic.v1.yaml
-    topic_sha256: 157f80ca1bc1a363f1e7d9ec0a13800c70c29c9d00ae4746feaa9a94fc09b84d
+    topic_sha256: 1331f14e1c812300cd5441dcad31507a38faa5bfc2c1c9867f9a35f535521975
   core_compatibility:
     min: 0.1.0
   poster:

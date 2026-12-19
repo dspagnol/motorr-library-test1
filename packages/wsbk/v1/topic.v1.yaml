@@ -9,6 +9,7 @@ core_compatibility:
 topic:
   code: wsbk
   name: WorldSBK
+  name_sort: wsbk1
   description: 'Superbike World Championship (also known as WorldSBK, SBK, World Superbike, WSB, or WSBK) is a
     silhouette road racing series based on heavily modified production sports motorcycles.'
   event_types:

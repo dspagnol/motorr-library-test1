@@ -9,6 +9,7 @@ core_compatibility:
 topic:
   code: moto3
   name: Moto3
+  name_sort: motogp3
   description: FIM Moto3 World Championship is the lightweight class of the Fédération Internationale de Motocyclisme (FIM)
     Road Racing World Championship.
   event_types:

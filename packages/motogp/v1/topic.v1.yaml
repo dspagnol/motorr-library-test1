@@ -9,6 +9,7 @@ core_compatibility:
 topic:
   code: motogp
   name: MotoGP
+  name_sort: motogp1
   description: The MotoGP World Championship is the premier class of motorcycle road racing events held on road circuits sanctioned
     by the Fédération Internationale de Motocyclisme (FIM). It is the top division of the FIM Road Racing World Championship
     Grand Prix.

@@ -9,6 +9,7 @@ core_compatibility:
 topic:
   code: moto2
   name: Moto2
+  name_sort: motogp2
   description: FIM Moto2 World Championship is the intermediate class of the Fédération Internationale de Motocyclisme (FIM)
     Road Racing World Championship.
   event_types:

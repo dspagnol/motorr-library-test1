@@ -9,6 +9,7 @@ core_compatibility:
 topic:
   code: wwcr
   name: WorldWCR
+  name_sort: wsbk5
   description: The FIM Women's Circuit Racing World Championship (WorldWCR) is the premier female only circuit racing series.
   event_types:
     - code: 01fp
